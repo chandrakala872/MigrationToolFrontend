@@ -1,6 +1,5 @@
-
 import React from "react";
-import logo from "../assets/tslogo.png";
+import logo from "./assets/tslogo.png";
 import "./Welcome.css";
  
 const Welcome = () => {
@@ -9,11 +8,11 @@ const Welcome = () => {
       <div style={styles.container}>
         <div className="textSection">
           <h1 className="left-heading">
-            Seamless migration starts with databases.
+            Seamless migration starts with databases
           </h1>
-          <p className="left-subcaption">
+          {/* <p className="left-subcaption">
             Migrate from MongoDB to Couchbase with speed, trust, and security.
-          </p>
+          </p> */}
         </div>
  
         <div style={styles.logoSection}>
@@ -47,4 +46,3 @@ const styles = {
 };
  
 export default Welcome;
- 

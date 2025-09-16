@@ -316,3 +316,39 @@
   margin-top: 8px;
   font-size: 14px;
 }
+
+
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.start-migration-button, .stop-migration-button {
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  border: none;
+}
+
+.start-migration-button {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.start-migration-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.stop-migration-button {
+  background-color: #f44336;
+  color: white;
+}
+
+.stop-migration-button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
