@@ -58,6 +58,8 @@ import Navbar from './Components/Navbar';
 import Dashboard from './Components/Dashboard';
 import Migration from './Components/Migration';
 //import HiveConnection from './Components/HiveConnection';
+import Gemfire from './Components/GEMFIRE/Gemfire';
+
 import Settings from './Components/Settings';
 import Profile from './Components/Profile';
 import Login from './Components/Login';
@@ -69,9 +71,9 @@ import Welcome from './Components/Welcome';
 import Migration1 from './Components/Migration1';
 import HiveDetailsPage from './Components/HiveDetailsPage';
 import HBase from  './Components/HBase';
-import Gemfire from './Components/Gemfire';
 import HiveMigrationAnalysis from './Components/HiveMigrationAnalysis'; // ✅ Import new component
 import MongoDB from './Components/MongoDB';
+import Hive from './Components/HIVE/Hive';
 import './App.css';
  
 const App = () => {
@@ -96,7 +98,7 @@ const App = () => {
  
             {/* Migration pages */}
             <Route path="/migration/mongodb" element={<MongoDB />} />
-            <Route path="/migration/hive" element={<Migration1 />} />
+            <Route path="/migration/hive" element={<Hive />} />
             <Route path="/migration/hbase" element={<HBase />} />
             <Route path="/migration/gemfire" element={<Gemfire />} />
             <Route path="/hive-details" element={<HiveDetailsPage />} />

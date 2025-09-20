@@ -1,3 +1,4 @@
+// progressbar is coming correctly 
 // import React, { useState, useEffect, useRef } from 'react';
 // import SockJS from 'sockjs-client';
 // import { Client } from '@stomp/stompjs';
@@ -102,7 +103,7 @@
 
 // export default HBaseMigration;
 
-
+// correct progressbar 
 import React, { useState, useEffect, useRef } from 'react';
 import SockJS from 'sockjs-client';
 import { Client } from '@stomp/stompjs';
@@ -299,18 +300,18 @@ const HBaseProgressbar = ({
 
   return (
     <div style={styles.container}>
-      <h2 style={styles.title}>Data Migration Progress</h2>
+      {/* <h2 style={styles.title}>Data Migration Progress</h2> */}
       
-      <div style={styles.connectionStatus(connected)}>
-        {connected ? '🟢 Connected to Live Updates' : '🔴 Disconnected - No live updates'}
-      </div>
+      {/* <div style={styles.connectionStatus(connected)}>
+         {connected ? '🟢 Connected to Live Updates' : '🔴 Disconnected - No live updates'} 
+      </div> */}
       
-      <div style={styles.sourceInfo}>
-        <div><strong>Source:</strong> HBase {namespace}:{table}</div>
+      {/* <div style={styles.sourceInfo}>
+        <div><strong>Source:</strong> HBase {namespace}:{table}</div>//
         <div><strong>Target:</strong> Couchbase {bucket}.{scope}.{collection}</div>
         <div><strong>Migration ID:</strong> {migrationId}</div>
         <div><strong>Connection:</strong> WebSocket (STOMP)</div>
-      </div>
+      </div> */}
       
       <div style={styles.progressBarContainer}>
         <div style={styles.progressBarFill(progressPercentage)}>
@@ -340,20 +341,20 @@ const HBaseProgressbar = ({
           <div style={styles.statLabel}>Elapsed Time</div>
         </div>
         
-        <div style={styles.statCard}>
+        {/* <div style={styles.statCard}>
           <div style={styles.statNumber}>
             {estimatedTimeRemaining}
           </div>
           <div style={styles.statLabel}>Estimated Time Left</div>
-        </div>
+        </div> */}
       </div>
       
-      <div style={styles.statusContainer(progressData.status)}>
+      {/* <div style={styles.statusContainer(progressData.status)}>
         <strong>Status:</strong> {progressData.status}
-      </div>
+      </div> */}
       
       {/* Debug section */}
-      <details style={styles.debugSection}>
+      {/* <details style={styles.debugSection}>
         <summary>Debug: Recent WebSocket Messages (Last 10)</summary>
         <div style={styles.messagesList}>
           {messages.length === 0 ? (
@@ -366,7 +367,7 @@ const HBaseProgressbar = ({
             ))
           )}
         </div>
-      </details>
+      </details> */}
     </div>
   );
 };
@@ -499,3 +500,9 @@ const styles = {
 };
 
 export default HBaseProgressbar;
+
+
+
+
+
+

@@ -289,7 +289,7 @@ const steps = [
   { title: "", description: "" },
   { title: "", description: "" },
   { title: "HBase Metadata", description: "" },
-  { title: "Migration Settings", description: "Configure migration parameters and options." },
+  // { title: "Migration Settings", description: "Configure migration parameters and options." },
   { title: "Select & Map", description: "Select data and map fields." },
   { title: "Migration Progress", description: "Monitor migration progress." },
 ];

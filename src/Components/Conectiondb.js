@@ -269,7 +269,7 @@ const Conectiondb = () => {
             value={bucketName}
             onChange={(e) => setBucketName(e.target.value)}
             disabled={couchConnected}
-            style={{ width: '100%', marginTop: 8 }}
+            style={{ width: '100%', marginTop: 10 }}
           />
  
           <button

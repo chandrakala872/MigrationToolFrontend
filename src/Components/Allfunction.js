@@ -186,4 +186,4 @@ export default function TransferAllFunctions() {
     </div>
   );
 }
-//cdc completed suceessfully
+//UI full latest update
